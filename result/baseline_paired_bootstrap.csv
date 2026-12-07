@@ -1,0 +1,4 @@
+split,left,right,seeds,clips,top1_delta_right_minus_left,ci95_low,ci95_high,bootstrap_repetitions
+1,mean_pool_linear_uniform_k8_n16_d0,temporal_uniform_k8_n16_d2,3,1530,-0.0224400871459695,-0.03485838779956427,-0.010021786492374727,2000
+1,temporal_uniform_k8_n16_d2,temporal_topk_ste_k8_n16_d2,3,1530,0.017211328976034855,0.005659041394335511,0.028540305010893243,2000
+1,temporal_random_k8_n16_d2,temporal_topk_ste_k8_n16_d2,3,1530,0.021350762527233114,0.009150326797385621,0.03421023965141609,2000

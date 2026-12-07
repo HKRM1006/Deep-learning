@@ -1,0 +1,13 @@
+model,params,latency_p50_ms,latency_p95_ms,throughput_clips_s,hardware,warmup,repeats,N
+A2_k8,78387,3819.66,3997.22,0.2593,"Intel Core i7-1165G7 (CPU, 4 threads)",1,5,16
+A2_k16,78387,3746.27,3989.29,0.2627,"Intel Core i7-1165G7 (CPU, 4 threads)",1,5,16
+P1_k8,900915,3956.49,4091.23,0.2544,"Intel Core i7-1165G7 (CPU, 4 threads)",1,5,16
+P2_k8,1097780,4458.88,4802.96,0.2305,"Intel Core i7-1165G7 (CPU, 4 threads)",1,5,16
+X1_k8,78337,4401.14,4459.13,0.2281,"Intel Core i7-1165G7 (CPU, 4 threads)",1,5,16
+X2_k8,982759,4705.21,4985.77,0.2153,"Intel Core i7-1165G7 (CPU, 4 threads)",1,5,16
+X4_k8,802903,4477.73,5000.29,0.2163,"Intel Core i7-1165G7 (CPU, 4 threads)",1,5,16
+X4_topk8,999768,4433.73,4783.63,0.2211,"Intel Core i7-1165G7 (CPU, 4 threads)",1,5,16
+X3_k16,478133,4463.68,4771.55,0.221,"Intel Core i7-1165G7 (CPU, 4 threads)",1,5,16
+X4_k16,802903,4460.53,4925.74,0.2184,"Intel Core i7-1165G7 (CPU, 4 threads)",1,5,16
+X5_k16,81409,4736.78,4813.72,0.212,"Intel Core i7-1165G7 (CPU, 4 threads)",1,5,16
+X6_k16,802853,4805.91,5013.44,0.208,"Intel Core i7-1165G7 (CPU, 4 threads)",1,5,16

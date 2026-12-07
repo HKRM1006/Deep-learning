@@ -1,0 +1,7 @@
+model,K,N_backbone,params,cpu_latency_p50_ms,cpu_latency_p95_ms,cpu_throughput_clips_s,hardware
+X4_k4,4,4,802903,1160.39,1265.16,0.8506,"Intel Core i7-1165G7 (CPU, 4 threads)"
+X5_k4,4,4,81409,1104.86,1124.57,0.9339,"Intel Core i7-1165G7 (CPU, 4 threads)"
+X6_k4,4,4,802853,1100.35,1124.56,0.9227,"Intel Core i7-1165G7 (CPU, 4 threads)"
+X4_k8,8,8,802903,2057.69,2328.91,0.4701,"Intel Core i7-1165G7 (CPU, 4 threads)"
+X5_k8,8,8,81409,2277.85,2392.75,0.4409,"Intel Core i7-1165G7 (CPU, 4 threads)"
+X6_k8,8,8,802853,2276.13,2407.56,0.4405,"Intel Core i7-1165G7 (CPU, 4 threads)"
